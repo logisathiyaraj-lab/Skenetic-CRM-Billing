@@ -851,3 +851,12 @@ h1{font-size:28px}
 .features li{padding:18px 0}
 .stat strong{font-size:21px}
 .wa{width:56px;height:56px}
+img { max-width: 100%; }
+
+@media (max-width: 700px) {
+  .header { flex-direction: column; align-items: flex-start; }
+  .menu { flex-wrap: wrap; }
+  .plans { flex-direction: column; align-items: center; }
+  .card { width: 100%; }
+  h2 { font-size: 24px; }
+}
