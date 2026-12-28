@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skenetic Digital | CRM &amp; Billing Software</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #14243e;
+  background: #ffffff;
+}
+a {
+  text-decoration: none;
+}
+
+/* header */
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 40px;
+  border-bottom: 1px solid #dddddd;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo img {
+  width: 55px;
+  height: 55px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+.logo h1 {
+  font-size: 20px;
+}
+.logo p {
+  color: #687386;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+.menu a {
+  color: #222222;
+  font-size: 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+.menu a:hover {
+  color: #1660f0;
+}
+.menu a.active {
+  background: #eaf1ff;
+  color: #1660f0;
+}
+.menu a.start {
+  background: #1660f0;
+  color: #ffffff;
+  padding: 12px 22px;
+}
+
+/* title */
+.title {
+  text-align: center;
+  padding: 30px 20px 0;
+}
+.title h4 {
+  color: #1660f0;
+  font-size: 12px;
+}
+.title h2 {
+  font-size: 30px;
+  margin: 10px 0 20px;
+}
+.title p {
+  color: #687386;
+}
+
+/* monthly and annual buttons */
+.toggle {
+  display: inline-block;
+  background: #f1f4f9;
+  padding: 6px;
+  border-radius: 10px;
+  margin: 30px 0 18px;
+}
+.toggle button {
+  border: none;
+  background: none;
+  padding: 11px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #475569;
+  cursor: pointer;
+}
+.toggle button.selected {
+  background: #14243e;
+  color: #ffffff;
+}
+
+/* plan cards */
+.plans {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 45px 20px 90px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 340px;
+  padding: 30px;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+}
+.growth {
+  border: 3px solid #1660f0;
+}
+.small-title {
+  font-size: 12px;
+  font-weight: bold;
+  color: #1660f0;
+  margin-bottom: 8px;
+}
+.card h3 {
+  font-size: 21px;
+}
+.users {
+  margin: 8px 0 28px;
+  color: #687386;
+}
+.label {
+  font-size: 12px;
+  font-weight: bold;
+}
+.price {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+.price span {
+  font-size: 15px;
+}
+.other {
+  color: #687386;
+  margin-bottom: 20px;
+}
+.fee {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+.card ul {
+  list-style: none;
+  margin: 24px 0 30px;
+  flex: 1;
+}
+.card li {
+  margin-bottom: 14px;
+}
+.button {
+  display: block;
+  text-align: center;
+  padding: 13px;
+  margin-top: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.choose {
+  background: #111c36;
+  color: #ffffff;
+}
+.whatsapp {
+  background: #25d366;
+  color: #ffffff;
+}
+
+/* floating whatsapp icon */
+.float {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25d366;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* mobile */
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+  .menu a {
+    font-size: 14px;
+    padding: 8px;
+  }
+  .title h2 {
+    font-size: 24px;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="logo">
+    <img src="skenetic-logo-blue.jpg" alt="Logo">
+    <div>
+      <h1>SKenetic Digital</h1>
+      <p>CRM &amp; Billing Platform</p>
+    </div>
+  </div>
+
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="crm.html">CRM</a>
+    <a href="billing.html">Billing</a>
+    <a href="how-it-works.html">How It Works</a>
+    <a href="pricing.html" class="active">Pricing</a>
+    <a href="faq.html">FAQ</a>
+  </div>
+
+  <div class="menu">
+    <a href="contact.html">Contact Us</a>
+    <a href="contact.html" class="start">Get Started</a>
+  </div>
+</div>
+
+<!-- Title -->
+<div class="title">
+  <h4>SUBSCRIPTION PLANS</h4>
+  <h2>Simple and Transparent Pricing for Every Business.</h2>
+  <p>Choose the right plan to manage your business operations efficiently.</p>
+
+  <div class="toggle">
+    <button id="monthlyBtn" class="selected" onclick="showMonthly()">Monthly Billing</button>
+    <button id="annualBtn" onclick="showAnnual()">Annual Billing</button>
+  </div>
+
+  <p>Currently viewing: <span id="viewing">Monthly</span> Subscription · One-Time Setup Fee fixed at ₹15,000</p>
+</div>
+
+<!-- Plans -->
+<div class="plans">
+
+  <!-- Starter -->
+  <div class="card">
+    <h3>Starter Plan</h3>
+    <p class="users">Up to 3 Users</p>
+    <p class="label">MONTHLY SUBSCRIPTION</p>
+    <p class="price"><b id="price1">₹1,000</b> <span class="period">/month</span></p>
+    <p class="other" id="other1">Annual option: ₹12,000/year</p>
+    <div class="fee">
+      <span>One-Time Setup Fee</span>
+      <b>₹15,000</b>
+    </div>
+    <ul>
+      <li>Lead and Contact Management</li>
+      <li>Follow-up Reminders and Alerts</li>
+      <li>Basic Email Sync</li>
+      <li>Standard Reports</li>
+      <li>Email and Phone Support</li>
+    </ul>
+    <a class="button choose" href="contact.html">Choose Starter Plan</a>
+    <a class="button whatsapp" href="https://wa.me/919080917850?text=Hi%2C%20I%20am%20interested%20in%20the%20Starter%20Plan" target="_blank">WhatsApp Enquiry</a>
+  </div>
+
+  <!-- Growth -->
+  <div class="card growth">
+    <p class="small-title">RECOMMENDED</p>
+    <h3>Growth Plan</h3>
+    <p class="users">Up to 10 Users</p>
+    <p class="label">MONTHLY SUBSCRIPTION</p>
+    <p class="price"><b id="price2">₹2,500</b> <span class="period">/month</span></p>
+    <p class="other" id="other2">Annual option: ₹30,000/year</p>
+    <div class="fee">
+      <span>One-Time Setup Fee</span>
+      <b>₹15,000</b>
+    </div>
+    <ul>
+      <li>Lead and Contact Management</li>
+      <li>Follow-up Reminders and Alerts</li>
+      <li>Email Integration</li>
+      <li>WhatsApp Templates</li>
+      <li>Advanced Analytics</li>
+      <li>Email and WhatsApp Integration</li>
+      <li>Priority Support</li>
+    </ul>
+    <a class="button choose" href="contact.html">Choose Growth Plan</a>
+    <a class="button whatsapp" href="https://wa.me/919080917850?text=Hi%2C%20I%20am%20interested%20in%20the%20Growth%20Plan" target="_blank">WhatsApp Enquiry</a>
+  </div>
+
+  <!-- Enterprise -->
+  <div class="card enterprise">
+    <p class="small-title">FULL OMNICHANNEL</p>
+    <h3>Enterprise Plan</h3>
+    <p class="users">Up to 25 Users</p>
+    <p class="label">MONTHLY SUBSCRIPTION</p>
+    <p class="price"><b id="price3">₹5,000</b> <span class="period">/month</span></p>
+    <p class="other" id="other3">Annual option: ₹60,000/year</p>
+    <div class="fee">
+      <span>One-Time Setup Fee</span>
+      <b>₹15,000</b>
+    </div>
+    <ul>
+      <li>Lead and Contact Management</li>
+      <li>Follow-up Reminders and Alerts</li>
+      <li>Full Omnichannel Automation</li>
+      <li>Email and WhatsApp Integration</li>
+      <li>Custom Dashboards</li>
+      <li>Advanced Analytics</li>
+      <li>Dedicated Account Manager</li>
+    </ul>
+    <a class="button choose" href="contact.html">Choose Enterprise Plan</a>
+    <a class="button whatsapp" href="https://wa.me/919080917850?text=Hi%2C%20I%20am%20interested%20in%20the%20Enterprise%20Plan" target="_blank">WhatsApp Enquiry</a>
+  </div>
+
+</div>
+
+<!-- Floating WhatsApp -->
+<a class="float" href="https://wa.me/919080917850" target="_blank" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 21l1.6-4.8A9 9 0 1112 21a9 9 0 01-4.3-1.1zM9 8c-1 3 4 8 7 7l.5-1.5-2.5-1-1 1c-1.5-.5-2.5-1.5-3-3l1-1-1-2.5z"/>
+  </svg>
+</a>
+
+<script>
+function showMonthly() {
+  document.getElementById("price1").innerHTML = "₹1,000";
+  document.getElementById("price2").innerHTML = "₹2,500";
+  document.getElementById("price3").innerHTML = "₹5,000";
+
+  document.getElementById("other1").innerHTML = "Annual option: ₹12,000/year";
+  document.getElementById("other2").innerHTML = "Annual option: ₹30,000/year";
+  document.getElementById("other3").innerHTML = "Annual option: ₹60,000/year";
+
+  changeText("MONTHLY SUBSCRIPTION", "/month", "Monthly");
+  document.getElementById("monthlyBtn").className = "selected";
+  document.getElementById("annualBtn").className = "";
+}
+
+function showAnnual() {
+  document.getElementById("price1").innerHTML = "₹12,000";
+  document.getElementById("price2").innerHTML = "₹30,000";
+  document.getElementById("price3").innerHTML = "₹60,000";
+
+  document.getElementById("other1").innerHTML = "Monthly option: ₹1,000/month";
+  document.getElementById("other2").innerHTML = "Monthly option: ₹2,500/month";
+  document.getElementById("other3").innerHTML = "Monthly option: ₹5,000/month";
+
+  changeText("ANNUAL SUBSCRIPTION", "/year", "Annual");
+  document.getElementById("annualBtn").className = "selected";
+  document.getElementById("monthlyBtn").className = "";
+}
+
+// same text in all three cards
+function changeText(label, period, name) {
+  var labels = document.getElementsByClassName("label");
+  var periods = document.getElementsByClassName("period");
+  for (var i = 0; i < labels.length; i++) {
+    labels[i].innerHTML = label;
+    periods[i].innerHTML = period;
+  }
+  document.getElementById("viewing").innerHTML = name;
+}
+</script>
+</body>
+</html>
