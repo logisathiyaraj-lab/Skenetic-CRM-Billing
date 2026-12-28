@@ -32,4 +32,4 @@
     var text = link.textContent.replace("→", "").trim().toLowerCase();
     if (pages.hasOwnProperty(text)) link.setAttribute("href", pages[text]);
   });
-})();s
+})();
