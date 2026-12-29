@@ -3,164 +3,72 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Skenetic Digital | CRM &amp; Billing Software</title>
+<title>Skenetic Digital | FAQ</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:Poppins,sans-serif;color:#0f1a36;background:#fff}
-  a{text-decoration:none;color:inherit}
-  header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:16px 3%;background:#fffffff2;border-bottom:1px solid #e5e9f0}
-  .brand{display:flex;gap:14px;align-items:center}
-  .logo{width:56px;height:56px;border-radius:8px;background:#0240c4;color:#fff;display:grid;place-items:center;font-size:9px;font-weight:700}
-  .brand small{display:block;color:#64748b}
-  nav{display:flex;flex-wrap:wrap;gap:4px}
-  nav a{padding:10px 14px;border-radius:8px;font-weight:500;color:#475569}
-  nav .active{background:#eef3ff;color:#1760ee}
-  .actions{display:flex;gap:24px;align-items:center;font-weight:500}
-  .start{background:#1760ee;color:#fff;padding:12px 24px;border-radius:8px}
-  main{max-width:1440px;margin:auto;padding:32px 3% 60px;text-align:center}
-  .eyebrow{color:#1760ee;font-weight:600;font-size:14px}
-  h2{font-size:clamp(28px,4vw,44px);max-width:920px;margin:8px auto 24px;line-height:1.2}
-  .sub,.note{color:#64748b}
-  .sub{font-size:18px}
-  .toggle{display:inline-flex;margin:44px 0 20px;padding:6px;background:#f1f4f9;border-radius:12px}
-  .toggle button{border:0;background:none;font:600 16px Poppins,sans-serif;color:#475569;padding:14px 28px;border-radius:9px;cursor:pointer}
-  .toggle button[aria-pressed=true]{background:#0f1a36;color:#fff}
-  .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:42px;margin-top:64px;text-align:left}
-  .card{position:relative;display:flex;flex-direction:column;border:1px solid #e2e8f0;border-radius:14px;padding:42px}
-  .growth{border:3px solid #1760ee}
-  .ent{background:#111c36;color:#fff}
-  .badge{position:absolute;top:-19px;left:50%;transform:translateX(-50%);background:#1760ee;color:#fff;padding:7px 20px;border-radius:30px;font-size:14px;font-weight:600}
-  .tag{position:absolute;top:42px;right:42px;color:#f5b700;border:1px solid #f5b70066;background:#f5b7001a;border-radius:6px;padding:7px 14px;font-size:12px;font-weight:600}
-  h3{font-size:25px}
-  .ent h3{max-width:55%}
-  .users{align-self:flex-start;background:#f1f5f9;color:#475569;border-radius:7px;padding:6px 14px;margin:14px 0 46px;font-size:15px;font-weight:500}
-  .ent .users{background:#27324c;color:#e2e8f0}
-  .label{color:#64748b;font-weight:600;font-size:15px}
-  .price{color:#64748b;font-weight:600;font-size:20px}
-  .price b{color:#1760ee;font-size:48px}
-  .alt{color:#64748b;margin-bottom:28px}
-  .ent :is(.label,.price,.alt){color:#cbd5e1}
-  .ent .price b{color:#f5b700}
-  .fee{display:flex;justify-content:space-between;gap:10px;padding:18px 20px;border:1px solid #e2e8f0;background:#f8fafc;border-radius:10px}
-  .ent .fee{background:#1d2843;border-color:#35415e}
-  ul{list-style:none;margin:32px 0 60px;flex:1}
-  li{margin-bottom:18px;padding-left:38px;text-indent:-38px}
-  li::before{content:"✓";display:inline-block;width:38px;text-indent:0;color:#16a34a}
-  .ent li::before{color:#f5b700}
-  .btn{display:block;text-align:center;padding:16px;border-radius:9px;font-weight:600;font-size:17px;margin-top:15px}
-  .choose{background:#111c36;color:#fff}
-  .ent .choose{background:#f5b700;color:#111c36}
-  .wa,.float{background:#25d366;color:#fff}
-  .float{position:fixed;right:30px;bottom:30px;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-size:34px;box-shadow:0 6px 20px #0003}
-  /* smaller fonts, gap between logo and menu */
-  body{font-size:14px}
-  nav{margin-left:64px;margin-right:auto}
-  nav a{padding:8px 11px}
-  h2{font-size:clamp(24px,3vw,34px);max-width:720px}
-  .sub{font-size:15px}
-  .eyebrow,.label,.users,.badge{font-size:12px}
-  .toggle button{font-size:14px;padding:11px 22px}
-  h3{font-size:20px}
-  .price{font-size:15px}
-  .price b{font-size:36px}
-  .tag{font-size:10px}
-  .btn{font-size:14px;padding:13px}
-  @media(max-width:900px){nav{margin-left:0}}
-  #faq{background:#f4f6fc;padding:40px 4% 60px;text-align:center}
-  .list{max-width:900px;margin:32px auto 0;background:#fff;border:1px solid #e2e8f0;border-radius:12px;text-align:left}
-  details{border-bottom:1px solid #e2e8f0}
-  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;padding:20px 26px;font-size:16px;font-weight:500}
-  summary::after{content:"⌄"}
-  details[open] summary::after{content:"⌃"}
-  details p{padding:0 26px 22px;color:#64748b;line-height:1.7}
-  .cta{background:#111c36;color:#fff;text-align:center;padding:56px 4%}
-  .cta p{max-width:660px;margin:0 auto 32px;line-height:1.7;color:#e2e8f0}
-  .cta .btn{display:inline-block;margin:6px;padding:15px 30px}
-  .blue{background:#1760ee}
-  footer{background:#080d20;color:#94a3b8;border-top:1px solid #1e293b;padding:56px 3% 80px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px;line-height:1.8}
-  footer h4,footer strong{color:#fff;margin-bottom:12px;display:block}
-  footer .brand strong{margin:0}
-  footer a{display:block;margin-bottom:10px}
-  footer .about{margin-top:20px}
-</style>
-<style>
-/* same header as index.html */
-.skh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;min-height:74px;padding:10px 45px;border-bottom:1px solid #ddd;background:#fff;font-family:Arial,sans-serif;line-height:normal}
-.skb{display:flex;align-items:center;gap:10px}
-.skb img{width:55px;height:55px;border-radius:8px;object-fit:contain}
-.skb b{font-size:20px;color:#14243e}
-.skb small{font-size:14px;color:#687386}
-.skm,.skr{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
-.skr{gap:15px}
-.skh a{padding:14px 15px;border-radius:8px;font-size:17px;font-weight:400;color:#222;white-space:nowrap}
-.skh a:hover{color:#1660f0}
-.skh a.active{background:#eaf1ff;color:#1660f0}
-.skh a.go{background:#1660f0;color:#fff;padding:15px 24px;border-radius:9px;margin:5px}
-@media(max-width:700px){.skh{flex-direction:column;align-items:flex-start;padding:15px}.skh a{padding:9px;font-size:14px}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Poppins', sans-serif; color: #0f1a36; font-size: 14px; }
+a { text-decoration: none; }
+.header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding: 14px 43px; border-bottom: 1px solid #e5e9f0; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand small { color: #687386; }
+.logo { width: 55px; height: 55px; border-radius: 8px; object-fit: contain; }
+.menu, .right { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.header a { padding: 12px 14px; border-radius: 8px; color: #334155; }
+.header a.active { background: #eaf1ff; color: #1660f0; }
+.header a.button { background: #1660f0; color: #fff; padding: 12px 22px; }
+.faq { background: #f4f6fc; padding: 40px 20px 60px; text-align: center; }
+.eyebrow { color: #1660f0; font-weight: 600; font-size: 13px; }
+h2 { font-size: 34px; margin: 8px 0 20px; }
+.list { max-width: 900px; margin: 30px auto 0; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; text-align: left; }
+details { border-bottom: 1px solid #e2e8f0; }
+details:last-child { border: 0; }
+summary { display: flex; justify-content: space-between; gap: 15px; padding: 20px 26px; font-size: 16px; font-weight: 500; cursor: pointer; list-style: none; }
+summary::after { content: "⌄"; }
+details[open] summary::after { content: "⌃"; }
+details p { padding: 0 26px 22px; color: #64748b; line-height: 1.7; }
+.cta { background: #111c36; color: #fff; text-align: center; padding: 56px 20px; }
+.cta p { max-width: 660px; margin: 0 auto 30px; line-height: 1.7; color: #e2e8f0; }
+.cta a { display: inline-block; margin: 6px; padding: 14px 28px; border-radius: 9px; color: #fff; font-weight: 600; background: #1660f0; }
+.cta a.wa { background: #25d366; }
 </style>
 </head>
 <body>
-  <div class="skh">
-    <div class="skb">
-      <img src="skenetic-logo-blue.jpg" alt="Logo">
-      <div><b>SKenetic Digital</b><br><small>CRM &amp; Billing Platform</small></div>
-    </div>
-    <div class="skm">
-      <a href="index.html">Home</a>
-      <a href="features.html">Features</a>
-      <a href="crm.html">CRM</a>
-      <a href="billing.html">Billing</a>
-      <a href="how-it-works.html">How It Works</a>
-      <a href="pricing.html">Pricing</a>
-      <a href="faq.html" class="active">FAQ</a>
-    </div>
-    <div class="skr"><a href="contact.html">Contact Us</a><a class="go" href="contact.html">Get Started</a></div>
+<div class="header">
+  <div class="brand">
+    <img src="skenetic-logo-blue.jpg" class="logo" alt="Logo">
+    <div><b>Skenetic Digital</b><br><small>CRM &amp; Billing Platform</small></div>
   </div>
+  <div class="menu">
+    <a href="index.html">Home</a><a href="features.html">Features</a><a href="crm.html">CRM</a><a href="billing.html">Billing</a><a href="how-it-works.html">How It Works</a><a href="pricing.html">Pricing</a><a class="active" href="faq.html">FAQ</a>
+  </div>
+  <div class="right"><a href="contact.html">Contact Us</a><a class="button" href="contact.html">Get Started</a></div>
+</div>
 
-  <main>
-    <section id="faq">
-      <p class="eyebrow">SUPPORT &amp; CLARITY</p>
-      <h2>Frequently Asked Questions</h2>
-      <div class="list">
-      <details open><summary>What is CRM and Billing Software?</summary><p>It is an integrated business management platform that brings Customer Relationship Management (leads, contacts, follow-ups, telecalling, and sales pipeline) together with Billing Management (invoices, customer billing, payment tracking, inventory, and reports) in a single system.</p></details>
-      <details><summary>What is included in the One-Time Setup Fee?</summary><p>[Intha answer-a inga podunga]</p></details>
-      <details><summary>How many users can access the software?</summary><p>[Intha answer-a inga podunga]</p></details>
-      <details><summary>What is the difference between Monthly and Annual Billing?</summary><p>[Intha answer-a inga podunga]</p></details>
-      <details><summary>Can I upgrade my subscription plan?</summary><p>[Intha answer-a inga podunga]</p></details>
-      <details><summary>Is WhatsApp integration available?</summary><p>[Intha answer-a inga podunga]</p></details>
-      </div>
-    </section>
-    <section class="cta" id="contact">
-      <h2>Ready to Simplify Your Business Operations?</h2>
-      <p>Manage customers, streamline billing, and take better control of your business with one powerful platform.</p>
-      <a class="btn blue" href="pricing.html#pricing">Explore Subscription Plans →</a>
-      <a class="btn wa" href="https://wa.me/919080917850?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20CRM%20%26%20Billing%20Software%20and%20schedule%20a%20free%20consultation." target="_blank" rel="noopener">Contact Us on WhatsApp</a>
-    </section>
-  </main>
-  <footer>
-    <div>
-      <div class="brand"><div class="logo">SKENETIC<br>DIGITAL</div><div><strong>Skenetic Digital</strong><small>CRM &amp; Billing Platform</small></div></div>
-      <p class="about">An integrated CRM and Billing Management Software platform by Skenetic Digital, built to help growing businesses manage leads, customer relationships, follow-ups, invoicing, payments, and reports.</p>
-    </div>
-    <div><h4>QUICK LINKS</h4><a href="index.html">Home</a><a href="#">About</a><a href="features.html">Features</a><a href="pricing.html#pricing">Pricing</a><a href="faq.html">FAQ</a></div>
-    <div><h4>SOFTWARE</h4><a href="crm.html">CRM Management</a><a href="crm.html">Lead Management</a><a href="billing.html">Billing Management</a><a href="billing.html">Invoice Management</a><a href="billing.html">Invoice Management</a></div>
-    <div><h4>CONTACT DETAILS</h4><strong>Skenetic Digital</strong>
-      <a href="mailto:skeneticdigital@gmail.com">✉ skeneticdigital@gmail.com</a>
-      <a href="tel:+919080917850">✆ +91 9080917850</a>
-      <a href="tel:+918300226818">✆ +91 83002 26818</a>
-      <a href="https://wa.me/919080917850">WhatsApp: +91 9080917850</a></div>
-  </footer>
-  <a href="https://wa.me/919080917850" target="_blank" aria-label="WhatsApp"
-   style="position:fixed;right:30px;bottom:30px;z-index:99;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;">
-  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M3 21l1.6-4.8A9 9 0 1112 21a9 9 0 01-4.3-1.1zM9 8c-1 3 4 8 7 7l.5-1.5-2.5-1-1 1c-1.5-.5-2.5-1.500-3-3l1-1-1-2.500z"/>
-  </svg>
-</a>
-  <div class="footer">
-    <p>© 2026 Skenetic Digital. All rights reserved.</p>
+<div class="faq">
+  <p class="eyebrow">SUPPORT &amp; CLARITY</p>
+  <h2>Frequently Asked Questions</h2>
+  <div class="list">
+    <details open><summary>What is CRM and Billing Software?</summary><p>It is an integrated business management platform that brings Customer Relationship Management (leads, contacts, follow-ups, telecalling, and sales pipeline) together with Billing Management (invoices, customer billing, payment tracking, inventory, and reports) in a single system.</p></details>
+    <details><summary>What is included in the One-Time Setup Fee?</summary><p>[Intha answer-a inga podunga]</p></details>
+    <details><summary>How many users can access the software?</summary><p>[Intha answer-a inga podunga]</p></details>
+    <details><summary>What is the difference between Monthly and Annual Billing?</summary><p>[Intha answer-a inga podunga]</p></details>
+    <details><summary>Can I upgrade my subscription plan?</summary><p>[Intha answer-a inga podunga]</p></details>
+    <details><summary>Is WhatsApp integration available?</summary><p>[Intha answer-a inga podunga]</p></details>
   </div>
+</div>
+
+<div class="cta">
+  <h2>Ready to Simplify Your Business Operations?</h2>
+  <p>Manage customers, streamline billing, and take better control of your business with one powerful platform.</p>
+  <a href="pricing.html">Explore Subscription Plans →</a>
+  <a class="wa" href="https://wa.me/919080917850?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20CRM%20%26%20Billing%20Software%20and%20schedule%20a%20free%20consultation." target="_blank">Contact Us on WhatsApp</a>
+</div>
+
+<a href="https://wa.me/919080917850" target="_blank" aria-label="WhatsApp" style="position:fixed;right:30px;bottom:30px;z-index:99;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.8A9 9 0 1112 21a9 9 0 01-4.3-1.1zM9 8c-1 3 4 8 7 7l.5-1.5-2.5-1-1 1c-1.5-.5-2.5-1.5-3-3l1-1-1-2.5z"/></svg>
+</a>
+<!-- footer mobile.js-la irundhu varum -->
 <script src="mobile.js"></script>
 </body>
 </html>
