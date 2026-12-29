@@ -18,12 +18,49 @@ h1 { margin: 4px 0 44px; }
 .steps p { color: #64748b; line-height: 1.6; }
 .footer { text-align: center; padding: 25px; border-top: 1px solid #e5e9f0; }
 @media (max-width: 900px) { .steps { grid-template-columns: 1fr; } }
+/* header */
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 36px; background: #fff; border-bottom: 1px solid #e5e9f0; }
+.nav a { text-decoration: none; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand img { width: 44px; height: 44px; border-radius: 6px; }
+.brand small { display: block; color: #64748b; }
+.side { flex: 1; display: flex; justify-content: flex-end; align-items: center; gap: 4px; }
+.side a { padding: 9px; border-radius: 6px; color: #334155; font-weight: 500; white-space: nowrap; }
+.side a.active { background: #eaf1ff; color: #1660f0; }
+.side a.start { background: #1660f0; color: #fff; padding: 10px 18px; }
+.open, .close { display: none; border: 0; background: none; font-size: 28px; color: #14243e; cursor: pointer; }
+@media (max-width: 1000px) {
+  .nav { padding: 10px 15px; }
+  .open { display: block; }
+  .side { display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; position: fixed; top: 0; bottom: 0; right: 0; left: auto; width: 250px; padding: 60px 15px 20px; overflow-y: auto; background: #fff; box-shadow: -4px 0 20px #0003; z-index: 1000; transform: translateX(100%); visibility: hidden; transition: 0.25s; }
+  .side.show { transform: none; visibility: visible; }
+  .close { display: block; position: absolute; top: 8px; right: 15px; }
+  main { padding: 35px 16px; }
+}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<!-- header mobile.js-la irundhu varum -->
-<div class="header"></div>
+<div class="nav">
+  <div class="brand">
+    <img src="skenetic-logo-blue.jpg" alt="Logo">
+    <div><b>Skenetic Digital</b><small>CRM &amp; Billing Platform</small></div>
+  </div>
+  <button class="open" type="button" aria-label="Open menu" onclick="document.querySelector('.side').classList.add('show')">☰</button>
+  <div class="side">
+    <button class="close" type="button" aria-label="Close menu" onclick="document.querySelector('.side').classList.remove('show')">×</button>
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="crm.html">CRM</a>
+    <a href="billing.html">Billing</a>
+    <a href="how-it-works.html" class="active">How It Works</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact Us</a>
+    <a class="start" href="contact.html">Get Started</a>
+  </div>
+</div>
 
 <main>
   <p class="label">HOW IT WORKS</p>
@@ -58,6 +95,5 @@ h1 { margin: 4px 0 44px; }
   <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.8A9 9 0 1112 21a9 9 0 01-4.3-1.1zM9 8c-1 3 4 8 7 7l.5-1.5-2.5-1-1 1c-1.5-.5-2.5-1.5-3-3l1-1-1-2.5z"/></svg>
 </a>
 
-<script src="mobile.js"></script>
 </body>
 </html>
